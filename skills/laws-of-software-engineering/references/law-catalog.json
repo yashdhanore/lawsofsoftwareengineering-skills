@@ -1,0 +1,456 @@
+{
+  "source": "https://lawsofsoftwareengineering.com/api.json",
+  "generated": "2026-04-22T09:46:43Z",
+  "author": "Dr. Milan Milanovi\u0107",
+  "count": 56,
+  "laws": [
+    {
+      "slug": "conways-law",
+      "title": "Conway's Law",
+      "category": "Teams",
+      "experience": "senior",
+      "url": "https://lawsofsoftwareengineering.com/laws/conways-law/",
+      "markdown_url": "https://lawsofsoftwareengineering.com/laws/conways-law/index.md"
+    },
+    {
+      "slug": "premature-optimization",
+      "title": "Premature Optimization (Knuth's Optimization Principle)",
+      "category": "Planning",
+      "experience": "junior",
+      "url": "https://lawsofsoftwareengineering.com/laws/premature-optimization/",
+      "markdown_url": "https://lawsofsoftwareengineering.com/laws/premature-optimization/index.md"
+    },
+    {
+      "slug": "hyrums-law",
+      "title": "Hyrum's Law",
+      "category": "Architecture",
+      "experience": "senior",
+      "url": "https://lawsofsoftwareengineering.com/laws/hyrums-law/",
+      "markdown_url": "https://lawsofsoftwareengineering.com/laws/hyrums-law/index.md"
+    },
+    {
+      "slug": "boy-scout-rule",
+      "title": "The Boy Scout Rule",
+      "category": "Quality",
+      "experience": "junior",
+      "url": "https://lawsofsoftwareengineering.com/laws/boy-scout-rule/",
+      "markdown_url": "https://lawsofsoftwareengineering.com/laws/boy-scout-rule/index.md"
+    },
+    {
+      "slug": "yagni",
+      "title": "YAGNI (You Aren't Gonna Need It)",
+      "category": "Design",
+      "experience": "junior",
+      "url": "https://lawsofsoftwareengineering.com/laws/yagni/",
+      "markdown_url": "https://lawsofsoftwareengineering.com/laws/yagni/index.md"
+    },
+    {
+      "slug": "brooks-law",
+      "title": "Brooks's Law",
+      "category": "Teams",
+      "experience": "mid",
+      "url": "https://lawsofsoftwareengineering.com/laws/brooks-law/",
+      "markdown_url": "https://lawsofsoftwareengineering.com/laws/brooks-law/index.md"
+    },
+    {
+      "slug": "galls-law",
+      "title": "Gall's Law",
+      "category": "Architecture",
+      "experience": "senior",
+      "url": "https://lawsofsoftwareengineering.com/laws/galls-law/",
+      "markdown_url": "https://lawsofsoftwareengineering.com/laws/galls-law/index.md"
+    },
+    {
+      "slug": "law-of-leaky-abstractions",
+      "title": "The Law of Leaky Abstractions",
+      "category": "Architecture",
+      "experience": "mid",
+      "url": "https://lawsofsoftwareengineering.com/laws/law-of-leaky-abstractions/",
+      "markdown_url": "https://lawsofsoftwareengineering.com/laws/law-of-leaky-abstractions/index.md"
+    },
+    {
+      "slug": "teslers-law",
+      "title": "Tesler's Law (Conservation of Complexity)",
+      "category": "Architecture",
+      "experience": "senior",
+      "url": "https://lawsofsoftwareengineering.com/laws/teslers-law/",
+      "markdown_url": "https://lawsofsoftwareengineering.com/laws/teslers-law/index.md"
+    },
+    {
+      "slug": "cap-theorem",
+      "title": "CAP Theorem",
+      "category": "Architecture",
+      "experience": "senior",
+      "url": "https://lawsofsoftwareengineering.com/laws/cap-theorem/",
+      "markdown_url": "https://lawsofsoftwareengineering.com/laws/cap-theorem/index.md"
+    },
+    {
+      "slug": "second-system-effect",
+      "title": "Second-System Effect",
+      "category": "Architecture",
+      "experience": "senior",
+      "url": "https://lawsofsoftwareengineering.com/laws/second-system-effect/",
+      "markdown_url": "https://lawsofsoftwareengineering.com/laws/second-system-effect/index.md"
+    },
+    {
+      "slug": "fallacies-of-distributed-computing",
+      "title": "Fallacies of Distributed Computing",
+      "category": "Architecture",
+      "experience": "senior",
+      "url": "https://lawsofsoftwareengineering.com/laws/fallacies-of-distributed-computing/",
+      "markdown_url": "https://lawsofsoftwareengineering.com/laws/fallacies-of-distributed-computing/index.md"
+    },
+    {
+      "slug": "law-of-unintended-consequences",
+      "title": "Law of Unintended Consequences",
+      "category": "Architecture",
+      "experience": "senior",
+      "url": "https://lawsofsoftwareengineering.com/laws/law-of-unintended-consequences/",
+      "markdown_url": "https://lawsofsoftwareengineering.com/laws/law-of-unintended-consequences/index.md"
+    },
+    {
+      "slug": "zawinskis-law",
+      "title": "Zawinski's Law",
+      "category": "Architecture",
+      "experience": "senior",
+      "url": "https://lawsofsoftwareengineering.com/laws/zawinskis-law/",
+      "markdown_url": "https://lawsofsoftwareengineering.com/laws/zawinskis-law/index.md"
+    },
+    {
+      "slug": "dunbars-number",
+      "title": "Dunbar's Number",
+      "category": "Teams",
+      "experience": "senior",
+      "url": "https://lawsofsoftwareengineering.com/laws/dunbars-number/",
+      "markdown_url": "https://lawsofsoftwareengineering.com/laws/dunbars-number/index.md"
+    },
+    {
+      "slug": "ringelmann-effect",
+      "title": "The Ringelmann Effect",
+      "category": "Teams",
+      "experience": "mid",
+      "url": "https://lawsofsoftwareengineering.com/laws/ringelmann-effect/",
+      "markdown_url": "https://lawsofsoftwareengineering.com/laws/ringelmann-effect/index.md"
+    },
+    {
+      "slug": "prices-law",
+      "title": "Price's Law",
+      "category": "Teams",
+      "experience": "senior",
+      "url": "https://lawsofsoftwareengineering.com/laws/prices-law/",
+      "markdown_url": "https://lawsofsoftwareengineering.com/laws/prices-law/index.md"
+    },
+    {
+      "slug": "putts-law",
+      "title": "Putt's Law",
+      "category": "Teams",
+      "experience": "senior",
+      "url": "https://lawsofsoftwareengineering.com/laws/putts-law/",
+      "markdown_url": "https://lawsofsoftwareengineering.com/laws/putts-law/index.md"
+    },
+    {
+      "slug": "peter-principle",
+      "title": "Peter Principle",
+      "category": "Teams",
+      "experience": "mid",
+      "url": "https://lawsofsoftwareengineering.com/laws/peter-principle/",
+      "markdown_url": "https://lawsofsoftwareengineering.com/laws/peter-principle/index.md"
+    },
+    {
+      "slug": "bus-factor",
+      "title": "Bus Factor",
+      "category": "Teams",
+      "experience": "mid",
+      "url": "https://lawsofsoftwareengineering.com/laws/bus-factor/",
+      "markdown_url": "https://lawsofsoftwareengineering.com/laws/bus-factor/index.md"
+    },
+    {
+      "slug": "dilbert-principle",
+      "title": "Dilbert Principle",
+      "category": "Teams",
+      "experience": "senior",
+      "url": "https://lawsofsoftwareengineering.com/laws/dilbert-principle/",
+      "markdown_url": "https://lawsofsoftwareengineering.com/laws/dilbert-principle/index.md"
+    },
+    {
+      "slug": "parkinsons-law",
+      "title": "Parkinson's Law",
+      "category": "Planning",
+      "experience": "junior",
+      "url": "https://lawsofsoftwareengineering.com/laws/parkinsons-law/",
+      "markdown_url": "https://lawsofsoftwareengineering.com/laws/parkinsons-law/index.md"
+    },
+    {
+      "slug": "ninety-ninety-rule",
+      "title": "The Ninety-Ninety Rule",
+      "category": "Planning",
+      "experience": "mid",
+      "url": "https://lawsofsoftwareengineering.com/laws/ninety-ninety-rule/",
+      "markdown_url": "https://lawsofsoftwareengineering.com/laws/ninety-ninety-rule/index.md"
+    },
+    {
+      "slug": "hofstadters-law",
+      "title": "Hofstadter's Law",
+      "category": "Planning",
+      "experience": "junior",
+      "url": "https://lawsofsoftwareengineering.com/laws/hofstadters-law/",
+      "markdown_url": "https://lawsofsoftwareengineering.com/laws/hofstadters-law/index.md"
+    },
+    {
+      "slug": "goodharts-law",
+      "title": "Goodhart's Law",
+      "category": "Planning",
+      "experience": "senior",
+      "url": "https://lawsofsoftwareengineering.com/laws/goodharts-law/",
+      "markdown_url": "https://lawsofsoftwareengineering.com/laws/goodharts-law/index.md"
+    },
+    {
+      "slug": "gilbs-law",
+      "title": "Gilb's Law",
+      "category": "Planning",
+      "experience": "mid",
+      "url": "https://lawsofsoftwareengineering.com/laws/gilbs-law/",
+      "markdown_url": "https://lawsofsoftwareengineering.com/laws/gilbs-law/index.md"
+    },
+    {
+      "slug": "murphys-law",
+      "title": "Murphy's Law / Sod's Law",
+      "category": "Quality",
+      "experience": "junior",
+      "url": "https://lawsofsoftwareengineering.com/laws/murphys-law/",
+      "markdown_url": "https://lawsofsoftwareengineering.com/laws/murphys-law/index.md"
+    },
+    {
+      "slug": "postels-law",
+      "title": "Postel's Law",
+      "category": "Quality",
+      "experience": "mid",
+      "url": "https://lawsofsoftwareengineering.com/laws/postels-law/",
+      "markdown_url": "https://lawsofsoftwareengineering.com/laws/postels-law/index.md"
+    },
+    {
+      "slug": "broken-windows-theory",
+      "title": "Broken Windows Theory",
+      "category": "Quality",
+      "experience": "mid",
+      "url": "https://lawsofsoftwareengineering.com/laws/broken-windows-theory/",
+      "markdown_url": "https://lawsofsoftwareengineering.com/laws/broken-windows-theory/index.md"
+    },
+    {
+      "slug": "technical-debt",
+      "title": "Technical Debt",
+      "category": "Quality",
+      "experience": "junior",
+      "url": "https://lawsofsoftwareengineering.com/laws/technical-debt/",
+      "markdown_url": "https://lawsofsoftwareengineering.com/laws/technical-debt/index.md"
+    },
+    {
+      "slug": "linuss-law",
+      "title": "Linus's Law",
+      "category": "Quality",
+      "experience": "mid",
+      "url": "https://lawsofsoftwareengineering.com/laws/linuss-law/",
+      "markdown_url": "https://lawsofsoftwareengineering.com/laws/linuss-law/index.md"
+    },
+    {
+      "slug": "kernighans-law",
+      "title": "Kernighan's Law",
+      "category": "Quality",
+      "experience": "junior",
+      "url": "https://lawsofsoftwareengineering.com/laws/kernighans-law/",
+      "markdown_url": "https://lawsofsoftwareengineering.com/laws/kernighans-law/index.md"
+    },
+    {
+      "slug": "testing-pyramid",
+      "title": "Testing Pyramid",
+      "category": "Quality",
+      "experience": "junior",
+      "url": "https://lawsofsoftwareengineering.com/laws/testing-pyramid/",
+      "markdown_url": "https://lawsofsoftwareengineering.com/laws/testing-pyramid/index.md"
+    },
+    {
+      "slug": "pesticide-paradox",
+      "title": "Pesticide Paradox",
+      "category": "Quality",
+      "experience": "mid",
+      "url": "https://lawsofsoftwareengineering.com/laws/pesticide-paradox/",
+      "markdown_url": "https://lawsofsoftwareengineering.com/laws/pesticide-paradox/index.md"
+    },
+    {
+      "slug": "lehmans-laws",
+      "title": "Lehman's Laws of Software Evolution",
+      "category": "Quality",
+      "experience": "senior",
+      "url": "https://lawsofsoftwareengineering.com/laws/lehmans-laws/",
+      "markdown_url": "https://lawsofsoftwareengineering.com/laws/lehmans-laws/index.md"
+    },
+    {
+      "slug": "sturgeons-law",
+      "title": "Sturgeon's Law",
+      "category": "Quality",
+      "experience": "junior",
+      "url": "https://lawsofsoftwareengineering.com/laws/sturgeons-law/",
+      "markdown_url": "https://lawsofsoftwareengineering.com/laws/sturgeons-law/index.md"
+    },
+    {
+      "slug": "amdahls-law",
+      "title": "Amdahl's Law",
+      "category": "Scale",
+      "experience": "senior",
+      "url": "https://lawsofsoftwareengineering.com/laws/amdahls-law/",
+      "markdown_url": "https://lawsofsoftwareengineering.com/laws/amdahls-law/index.md"
+    },
+    {
+      "slug": "gustafsons-law",
+      "title": "Gustafson's Law",
+      "category": "Scale",
+      "experience": "senior",
+      "url": "https://lawsofsoftwareengineering.com/laws/gustafsons-law/",
+      "markdown_url": "https://lawsofsoftwareengineering.com/laws/gustafsons-law/index.md"
+    },
+    {
+      "slug": "metcalfes-law",
+      "title": "Metcalfe's Law",
+      "category": "Scale",
+      "experience": "senior",
+      "url": "https://lawsofsoftwareengineering.com/laws/metcalfes-law/",
+      "markdown_url": "https://lawsofsoftwareengineering.com/laws/metcalfes-law/index.md"
+    },
+    {
+      "slug": "dry-principle",
+      "title": "DRY (Don't Repeat Yourself)",
+      "category": "Design",
+      "experience": "junior",
+      "url": "https://lawsofsoftwareengineering.com/laws/dry-principle/",
+      "markdown_url": "https://lawsofsoftwareengineering.com/laws/dry-principle/index.md"
+    },
+    {
+      "slug": "kiss-principle",
+      "title": "KISS (Keep It Simple, Stupid)",
+      "category": "Design",
+      "experience": "junior",
+      "url": "https://lawsofsoftwareengineering.com/laws/kiss-principle/",
+      "markdown_url": "https://lawsofsoftwareengineering.com/laws/kiss-principle/index.md"
+    },
+    {
+      "slug": "solid-principles",
+      "title": "SOLID Principles",
+      "category": "Design",
+      "experience": "mid",
+      "url": "https://lawsofsoftwareengineering.com/laws/solid-principles/",
+      "markdown_url": "https://lawsofsoftwareengineering.com/laws/solid-principles/index.md"
+    },
+    {
+      "slug": "law-of-demeter",
+      "title": "Law of Demeter",
+      "category": "Design",
+      "experience": "mid",
+      "url": "https://lawsofsoftwareengineering.com/laws/law-of-demeter/",
+      "markdown_url": "https://lawsofsoftwareengineering.com/laws/law-of-demeter/index.md"
+    },
+    {
+      "slug": "principle-of-least-astonishment",
+      "title": "Principle of Least Astonishment",
+      "category": "Design",
+      "experience": "mid",
+      "url": "https://lawsofsoftwareengineering.com/laws/principle-of-least-astonishment/",
+      "markdown_url": "https://lawsofsoftwareengineering.com/laws/principle-of-least-astonishment/index.md"
+    },
+    {
+      "slug": "dunning-kruger-effect",
+      "title": "Dunning-Kruger Effect",
+      "category": "Decisions",
+      "experience": "junior",
+      "url": "https://lawsofsoftwareengineering.com/laws/dunning-kruger-effect/",
+      "markdown_url": "https://lawsofsoftwareengineering.com/laws/dunning-kruger-effect/index.md"
+    },
+    {
+      "slug": "hanlons-razor",
+      "title": "Hanlon's Razor",
+      "category": "Decisions",
+      "experience": "junior",
+      "url": "https://lawsofsoftwareengineering.com/laws/hanlons-razor/",
+      "markdown_url": "https://lawsofsoftwareengineering.com/laws/hanlons-razor/index.md"
+    },
+    {
+      "slug": "occams-razor",
+      "title": "Occam's Razor",
+      "category": "Decisions",
+      "experience": "junior",
+      "url": "https://lawsofsoftwareengineering.com/laws/occams-razor/",
+      "markdown_url": "https://lawsofsoftwareengineering.com/laws/occams-razor/index.md"
+    },
+    {
+      "slug": "sunk-cost-fallacy",
+      "title": "Sunk Cost Fallacy",
+      "category": "Decisions",
+      "experience": "mid",
+      "url": "https://lawsofsoftwareengineering.com/laws/sunk-cost-fallacy/",
+      "markdown_url": "https://lawsofsoftwareengineering.com/laws/sunk-cost-fallacy/index.md"
+    },
+    {
+      "slug": "map-is-not-the-territory",
+      "title": "The Map Is Not the Territory",
+      "category": "Decisions",
+      "experience": "mid",
+      "url": "https://lawsofsoftwareengineering.com/laws/map-is-not-the-territory/",
+      "markdown_url": "https://lawsofsoftwareengineering.com/laws/map-is-not-the-territory/index.md"
+    },
+    {
+      "slug": "confirmation-bias",
+      "title": "Confirmation Bias",
+      "category": "Decisions",
+      "experience": "mid",
+      "url": "https://lawsofsoftwareengineering.com/laws/confirmation-bias/",
+      "markdown_url": "https://lawsofsoftwareengineering.com/laws/confirmation-bias/index.md"
+    },
+    {
+      "slug": "hype-cycle-amaras-law",
+      "title": "The Hype Cycle & Amara's Law",
+      "category": "Decisions",
+      "experience": "mid",
+      "url": "https://lawsofsoftwareengineering.com/laws/hype-cycle-amaras-law/",
+      "markdown_url": "https://lawsofsoftwareengineering.com/laws/hype-cycle-amaras-law/index.md"
+    },
+    {
+      "slug": "lindy-effect",
+      "title": "The Lindy Effect",
+      "category": "Decisions",
+      "experience": "mid",
+      "url": "https://lawsofsoftwareengineering.com/laws/lindy-effect/",
+      "markdown_url": "https://lawsofsoftwareengineering.com/laws/lindy-effect/index.md"
+    },
+    {
+      "slug": "first-principles-thinking",
+      "title": "First Principles Thinking",
+      "category": "Decisions",
+      "experience": "mid",
+      "url": "https://lawsofsoftwareengineering.com/laws/first-principles-thinking/",
+      "markdown_url": "https://lawsofsoftwareengineering.com/laws/first-principles-thinking/index.md"
+    },
+    {
+      "slug": "inversion",
+      "title": "Inversion",
+      "category": "Decisions",
+      "experience": "mid",
+      "url": "https://lawsofsoftwareengineering.com/laws/inversion/",
+      "markdown_url": "https://lawsofsoftwareengineering.com/laws/inversion/index.md"
+    },
+    {
+      "slug": "pareto-principle",
+      "title": "Pareto Principle (80/20 Rule)",
+      "category": "Decisions",
+      "experience": "junior",
+      "url": "https://lawsofsoftwareengineering.com/laws/pareto-principle/",
+      "markdown_url": "https://lawsofsoftwareengineering.com/laws/pareto-principle/index.md"
+    },
+    {
+      "slug": "cunninghams-law",
+      "title": "Cunningham's Law",
+      "category": "Decisions",
+      "experience": "junior",
+      "url": "https://lawsofsoftwareengineering.com/laws/cunninghams-law/",
+      "markdown_url": "https://lawsofsoftwareengineering.com/laws/cunninghams-law/index.md"
+    }
+  ]
+}
