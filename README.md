@@ -2,22 +2,24 @@
 
 An agent-independent skill for applying the Laws of Software Engineering corpus to architecture reviews, planning tradeoffs, incident analysis, team design, quality work, scaling decisions, and engineering strategy.
 
+Repository: `yashdhanore/lawsofsoftwareengineering-skills`
+
 ## Install
 
 ```bash
-npx skills add <owner>/<repo> --skill laws-of-software-engineering
+npx skills add yashdhanore/lawsofsoftwareengineering-skills --skill laws-of-software-engineering
 ```
 
 List available skills in the repo:
 
 ```bash
-npx skills add <owner>/<repo> --list
+npx skills add yashdhanore/lawsofsoftwareengineering-skills --list
 ```
 
 Install directly from a full GitHub URL:
 
 ```bash
-npx skills add https://github.com/<owner>/<repo> --skill laws-of-software-engineering
+npx skills add https://github.com/yashdhanore/lawsofsoftwareengineering-skills --skill laws-of-software-engineering
 ```
 
 Install from a local checkout while developing:
