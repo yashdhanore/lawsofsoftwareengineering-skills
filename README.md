@@ -1,6 +1,6 @@
 # Laws of Software Engineering Skill
 
-An agent-independent skill for applying the Laws of Software Engineering corpus to architecture reviews, planning tradeoffs, incident analysis, team design, quality work, scaling decisions, and engineering strategy.
+A skill for applying the Laws of Software Engineering corpus to architecture reviews, planning tradeoffs, incident analysis, team design, quality work, scaling decisions, and engineering strategy.
 
 Repository: `yashdhanore/lawsofsoftwareengineering-skills`
 
